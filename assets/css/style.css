@@ -1,0 +1,142 @@
+:root {
+  --navy: #0b2545;
+  --navy-soft: #16345e;
+  --orange: #ff8a1f;
+  --green: #2fa866;
+  --ice: #f4f7f9;
+  --ink: #1b2a41;
+  --muted: #6b7a90;
+  --sidebar-w: 272px;
+}
+
+body {
+  background: var(--ice);
+  color: var(--ink);
+  font-family: "Manrope", sans-serif;
+}
+
+h1, h2, h3, h4, h5 { color: var(--navy); font-weight: 800; letter-spacing: -.01em; }
+
+/* ---------- Menu lateral (desktop) / sanduíche (mobile) ---------- */
+.sidebar {
+  background: var(--navy);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar .offcanvas-lg {
+  --bs-offcanvas-bg: var(--navy);
+  --bs-offcanvas-color: #fff;
+  --bs-offcanvas-width: var(--sidebar-w);
+}
+
+.brand-box {
+  background: #fff;
+  border-radius: 22px;
+  padding: .6rem;
+  margin-bottom: 1.5rem;
+  display: block;
+  width: 100%;
+}
+
+.brand-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.sidebar .nav-link {
+  color: #cdd8ea;
+  border-radius: 14px;
+  padding: .8rem 1rem;
+  font-weight: 600;
+}
+
+.sidebar .nav-link:hover { background: var(--navy-soft); color: #fff; }
+.sidebar .nav-link.active { background: var(--orange); color: var(--navy); }
+.sidebar .nav-link span { display: inline-block; width: 1.8rem; }
+
+@media (min-width: 992px) {
+  .sidebar { position: fixed; inset: 0 auto 0 0; width: var(--sidebar-w); }
+  .content { margin-left: var(--sidebar-w); }
+}
+
+.topbar { background: var(--navy); }
+
+/* Estrutura geral ---------- */
+.content { min-height: 100vh; padding: 1.25rem; }
+@media (min-width: 992px) { .content { padding: 2rem 2.5rem; } }
+
+.card { border: 0; border-radius: 20px; box-shadow: 0 6px 20px rgba(11, 37, 69, .06); }
+.btn-orange { background: var(--orange); color: var(--navy); font-weight: 700; border: 0; border-radius: 14px; }
+.btn-orange:hover { background: #e87a10; color: var(--navy); }
+.btn-navy { background: var(--navy); color: #fff; border-radius: 14px; font-weight: 700; }
+.btn-navy:hover { background: var(--navy-soft); color: #fff; }
+.form-control, .form-select { border-radius: 14px; border: 1px solid #dde4ec; background: #fff; }
+.search-bar .form-control, .search-bar .input-group-text { background: #fff; padding: .7rem 1rem; }
+
+.text-orange { color: var(--orange) !important; }
+.text-green { color: var(--green) !important; }
+.bg-green { background: var(--green) !important; }
+.bg-orange { background: var(--orange) !important; }
+.bg-navy { background: var(--navy) !important; }
+
+/* Banner da Home ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 55%, var(--navy-soft));
+  color: #fff;
+  border-radius: 28px;
+  overflow: hidden;
+  position: relative;
+}
+.hero h1 { color: #fff; }
+.hero::after {
+  content: ""; position: absolute; right: -60px; bottom: -80px;
+  width: 260px; height: 260px; border-radius: 50%; background: var(--orange); opacity: .9;
+}
+.hero-pets { position: relative; z-index: 1; display: flex; justify-content: center; align-items: flex-end; }
+.hero-pets img { width: 44%; max-width: 190px; }
+.hero-pets img + img { margin-left: -8%; margin-bottom: -4%; }
+.hero-badge { background: rgba(255, 255, 255, .12); border-radius: 50px; padding: .3rem .9rem; font-size: .85rem; }
+
+/* Avatares e cards de pets ---------- */
+.avatar-lg { width: 76px; height: 76px; object-fit: cover; }
+.pet-photo { width: 120px; height: 120px; object-fit: cover; }
+.pet-card .btn-delete { position: absolute; top: .75rem; right: .75rem; }
+
+/* Cards de indicadores ---------- */
+.stat-icon {
+  width: 46px; height: 46px; border-radius: 14px;
+  display: inline-flex; align-items: center; justify-content: center; font-size: 1.4rem;
+}
+.stat-value { font-size: 1.6rem; font-weight: 800; color: var(--navy); }
+.stat-label { color: var(--muted); font-size: .9rem; }
+
+/* Tabelas ---------- */
+.table { --bs-table-bg: transparent; margin: 0; }
+.table thead th { color: var(--muted); font-weight: 700; font-size: .85rem; border-bottom-width: 2px; white-space: nowrap; }
+.table td { vertical-align: middle; }
+
+/* Gráfico mensal (apenas CSS) ---------- */
+.chart-scroll { overflow-x: auto; }
+.chart { display: flex; align-items: flex-end; gap: .5rem; height: 240px; min-width: 460px; padding-top: 1rem; }
+.chart-col { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+.chart-bar { width: 100%; max-width: 36px; border-radius: 10px 10px 0 0; background: var(--orange); height: calc(var(--v) * 1%); }
+.chart-bar.top { background: var(--navy); }
+.chart-val { font-size: .68rem; color: var(--muted); margin-bottom: .2rem; }
+.chart-month { font-size: .78rem; font-weight: 700; margin-top: .4rem; color: var(--navy); }
+
+/* Nutrição ---------- */
+.pet-select { background: #fff; border-radius: 20px; padding: .6rem; box-shadow: 0 6px 20px rgba(11, 37, 69, .06); }
+.pet-select .nav-link { color: var(--navy); font-weight: 700; border-radius: 14px; display: flex; align-items: center; gap: .5rem; white-space: nowrap; }
+.pet-select .nav-link.active { background: var(--navy); color: #fff; }
+.pet-select img { width: 30px; height: 30px; object-fit: cover; }
+.nav-tabs .nav-link { color: var(--muted); font-weight: 700; }
+.nav-tabs .nav-link.active { color: var(--navy); border-color: #dde4ec #dde4ec var(--ice); background: var(--ice); }
+.check-card { background: var(--ice); border-radius: 14px; padding: .8rem 1rem .8rem 2.6rem; }
+.form-check-input:checked { background-color: var(--green); border-color: var(--green); }
+.accordion-button:not(.collapsed) { background: #fff3e6; color: var(--navy); }
+.accordion-item { border: 0; border-radius: 16px !important; overflow: hidden; margin-bottom: .75rem; box-shadow: 0 6px 20px rgba(11, 37, 69, .06); }
+
+/* Acessibilidade ---------- */
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }

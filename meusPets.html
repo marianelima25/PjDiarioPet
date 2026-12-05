@@ -1,11 +1,145 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>meusPetsDiarioPet</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meus Pets Diário do Pet</title>
+  <link rel="icon" href="assets/img/logo.png">
+
+  <!-- INÍCIO: Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FIM: Bootstrap CSS -->
+
+  <link href="assets/css/style.css" rel="stylesheet">
 </head>
+
 <body>
-    
+<!-- INÍCIO: Bootstrap Navbar (barra superior mobile com botão sanduíche) -->
+<header class="topbar navbar d-lg-none px-3 sticky-top">
+  <a class="navbar-brand d-flex align-items-center gap-2 text-white fw-bold" href="index.html">
+    <img src="assets/img/logo.png" alt="" width="40" height="40" class="bg-white rounded-3 p-1"> Diário do Pet
+  </a>
+  <button class="btn btn-orange" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral"
+          aria-controls="menuLateral" aria-label="Abrir menu">☰</button>
+</header>
+<!-- FIM: Bootstrap Navbar (barra superior mobile com botão sanduíche) -->
+
+<!-- INÍCIO: Bootstrap Offcanvas + Nav (menu lateral azul marinho) -->
+<aside class="sidebar">
+  <div class="offcanvas-lg offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="menuTitulo">
+    <div class="offcanvas-header d-lg-none">
+      <h5 class="offcanvas-title text-white" id="menuTitulo">Menu</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuLateral" aria-label="Fechar"></button>
+    </div>
+    <div class="offcanvas-body flex-column p-3 p-lg-4">
+      <a href="index.html" class="brand-box d-none d-lg-block"><img src="assets/img/logo.png" alt="Diário do Pet" class="img-fluid"></a>
+      <ul class="nav nav-pills flex-column gap-1">
+<li class="nav-item"><a class="nav-link" href="index.html"><span></span>Home</a></li>
+<li class="nav-item"><a class="nav-link active" href="meusPets.html" aria-current="page"><span></span>Meus Pets</a></li>
+<li class="nav-item"><a class="nav-link" href="agendamentos.html"><span></span>Agendamentos</a></li>
+<li class="nav-item"><a class="nav-link" href="nutricao.html"><span></span>Nutrição</a></li>
+<li class="nav-item"><a class="nav-link" href="financas.html"><span></span>Finanças</a></li>
+      </ul>
+    </div>
+  </div>
+</aside>
+<!-- FIM: Bootstrap Offcanvas + Nav (menu lateral azul marinho) -->
+
+<main class="content">
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+  <div><h1 class="h2 mb-1">Meus Pets</h1><p class="text-secondary mb-0">Encontre e gerencie os animais cadastrados.</p></div>
+  
+</div><!-- INÍCIO: Bootstrap Barra de pesquisa + botão adicionar -->
+<div class="d-flex flex-wrap justify-content-between gap-3 mb-4">
+  <form class="search-bar flex-grow-1" style="max-width:420px" role="search">
+    <div class="input-group shadow-sm rounded-4"><span class="input-group-text border-0 rounded-start-4">🔍</span>
+    <input type="search" class="form-control border-0 rounded-end-4" placeholder="Buscar pelo nome do pet" aria-label="Buscar pet"></div>
+  </form>
+  <button class="btn btn-orange px-4 py-2" type="button" data-bs-toggle="modal" data-bs-target="#modalPet">＋ Novo pet</button>
+</div>
+
+<!-- FIM: Bootstrap Barra de pesquisa + botão adicionar -->
+<div class="row g-3">
+
+<!-- INÍCIO: Bootstrap Card (pet Thor) -->
+<div class="col-6 col-md-4 col-xl-3"><div class="card pet-card h-100 text-center p-3 position-relative">
+  <button class="btn-delete btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir Thor">🗑️</button>
+  <img src="assets/img/golden.png" class="pet-photo rounded-circle mx-auto mt-3 mb-3" alt="Foto de Thor">
+  <h2 class="h5 mb-0">Thor</h2><small class="text-secondary">Golden Retriever</small>
+  <div class="d-flex justify-content-center gap-2 mt-3"><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark">4 anos</span><span class="badge rounded-pill bg-success bg-opacity-25 text-dark">32 kg</span></div>
+</div></div>
+<!-- FIM: Bootstrap Card (pet Thor) -->
+
+<!-- INÍCIO: Bootstrap Card (pet Mel) -->
+<div class="col-6 col-md-4 col-xl-3"><div class="card pet-card h-100 text-center p-3 position-relative">
+  <button class="btn-delete btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir Mel">🗑️</button>
+  <img src="assets/img/gato-laranja.png" class="pet-photo rounded-circle mx-auto mt-3 mb-3" alt="Foto de Mel">
+  <h2 class="h5 mb-0">Mel</h2><small class="text-secondary">Gato SRD</small>
+  <div class="d-flex justify-content-center gap-2 mt-3"><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark">2 anos</span><span class="badge rounded-pill bg-success bg-opacity-25 text-dark">4,2 kg</span></div>
+</div></div>
+<!-- FIM: Bootstrap Card (pet Mel) -->
+
+<!-- INÍCIO: Bootstrap Card (pet Bob) -->
+<div class="col-6 col-md-4 col-xl-3"><div class="card pet-card h-100 text-center p-3 position-relative">
+  <button class="btn-delete btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir Bob">🗑️</button>
+  <img src="assets/img/collie.png" class="pet-photo rounded-circle mx-auto mt-3 mb-3" alt="Foto de Bob">
+  <h2 class="h5 mb-0">Bob</h2><small class="text-secondary">Border Collie</small>
+  <div class="d-flex justify-content-center gap-2 mt-3"><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark">3 anos</span><span class="badge rounded-pill bg-success bg-opacity-25 text-dark">19 kg</span></div>
+</div></div>
+<!-- FIM: Bootstrap Card (pet Bob) -->
+
+<!-- INÍCIO: Bootstrap Card (pet Luna) -->
+<div class="col-6 col-md-4 col-xl-3"><div class="card pet-card h-100 text-center p-3 position-relative">
+  <button class="btn-delete btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir Luna">🗑️</button>
+  <img src="assets/img/gato-rajado.png" class="pet-photo rounded-circle mx-auto mt-3 mb-3" alt="Foto de Luna">
+  <h2 class="h5 mb-0">Luna</h2><small class="text-secondary">Gato Tigrado</small>
+  <div class="d-flex justify-content-center gap-2 mt-3"><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark">5 anos</span><span class="badge rounded-pill bg-success bg-opacity-25 text-dark">4,8 kg</span></div>
+</div></div>
+<!-- FIM: Bootstrap Card (pet Luna) -->
+
+<!-- INÍCIO: Bootstrap Card (pet Pipoca) -->
+<div class="col-6 col-md-4 col-xl-3"><div class="card pet-card h-100 text-center p-3 position-relative">
+  <button class="btn-delete btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir Pipoca">🗑️</button>
+  <img src="assets/img/filhote.png" class="pet-photo rounded-circle mx-auto mt-3 mb-3" alt="Foto de Pipoca">
+  <h2 class="h5 mb-0">Pipoca</h2><small class="text-secondary">Jack Russell</small>
+  <div class="d-flex justify-content-center gap-2 mt-3"><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark">6 meses</span><span class="badge rounded-pill bg-success bg-opacity-25 text-dark">6 kg</span></div>
+</div></div>
+<!-- FIM: Bootstrap Card (pet Pipoca) -->
+
+<!-- INÍCIO: Bootstrap Card (pet Nina) -->
+<div class="col-6 col-md-4 col-xl-3"><div class="card pet-card h-100 text-center p-3 position-relative">
+  <button class="btn-delete btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir Nina">🗑️</button>
+  <img src="assets/img/gato-cinza.png" class="pet-photo rounded-circle mx-auto mt-3 mb-3" alt="Foto de Nina">
+  <h2 class="h5 mb-0">Nina</h2><small class="text-secondary">Gato SRD</small>
+  <div class="d-flex justify-content-center gap-2 mt-3"><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark">1 ano</span><span class="badge rounded-pill bg-success bg-opacity-25 text-dark">3,6 kg</span></div>
+</div></div>
+<!-- FIM: Bootstrap Card (pet Nina) -->
+</div>
+
+<!-- INÍCIO: Bootstrap Modal (Adicionar novo pet) -->
+<div class="modal fade" id="modalPet" tabindex="-1" aria-labelledby="modalPetLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 rounded-4">
+      <div class="modal-header border-0"><h2 class="modal-title h5" id="modalPetLabel">Adicionar novo pet</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button></div>
+      <form><div class="modal-body">
+<div class="mb-3"><label class="form-label fw-bold">Nome</label><input type="text" class="form-control"></div>
+<div class="mb-3"><label class="form-label fw-bold">Espécie</label><select class="form-select"><option>Cachorro</option><option>Gato</option></select></div>
+<div class="mb-3"><label class="form-label fw-bold">Idade</label><input type="text" class="form-control"></div>
+<div class="mb-3"><label class="form-label fw-bold">Peso (kg)</label><input type="number" class="form-control"></div>
+      </div>
+      <div class="modal-footer border-0">
+        <button type="button" class="btn btn-light rounded-3" data-bs-dismiss="modal">Cancelar</button>
+        <button type="button" class="btn btn-orange" data-bs-dismiss="modal">Salvar pet</button>
+      </div></form>
+    </div>
+  </div>
+</div>
+<!-- FIM: Bootstrap Modal (Adicionar novo pet) -->
+
+</main>
+<!-- INÍCIO: Bootstrap JS (menu sanduíche, modais, abas e acordeões) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- FIM: Bootstrap JS -->
 </body>
 </html>

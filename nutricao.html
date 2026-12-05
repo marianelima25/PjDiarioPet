@@ -1,10 +1,224 @@
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>nutricaoDiarioPet</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nutrição Diário do Pet</title>
+  <link rel="icon" href="assets/img/logo.png">
+
+  <!-- INÍCIO: Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FIM: Bootstrap CSS -->
+
+  <link href="assets/css/style.css" rel="stylesheet">
 </head>
+
 <body>
-    
+<!-- INÍCIO: Bootstrap Navbar (barra superior mobile com botão sanduíche) -->
+<header class="topbar navbar d-lg-none px-3 sticky-top">
+  <a class="navbar-brand d-flex align-items-center gap-2 text-white fw-bold" href="index.html">
+    <img src="assets/img/logo.png" alt="" width="40" height="40" class="bg-white rounded-3 p-1"> Diário do Pet
+  </a>
+  <button class="btn btn-orange" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral"
+          aria-controls="menuLateral" aria-label="Abrir menu">☰</button>
+</header>
+<!-- FIM: Bootstrap Navbar (mobile - menu sanduíche) -->
+
+<!-- INÍCIO: Bootstrap Offcanvas + Nav -->
+<aside class="sidebar">
+  <div class="offcanvas-lg offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="menuTitulo">
+    <div class="offcanvas-header d-lg-none">
+      <h5 class="offcanvas-title text-white" id="menuTitulo">Menu</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuLateral" aria-label="Fechar"></button>
+    </div>
+    <div class="offcanvas-body flex-column p-3 p-lg-4">
+      <a href="index.html" class="brand-box d-none d-lg-block"><img src="assets/img/logo.png" alt="Diário do Pet" class="img-fluid"></a>
+      <ul class="nav nav-pills flex-column gap-1">
+<li class="nav-item"><a class="nav-link" href="index.html"><span></span>Home</a></li>
+<li class="nav-item"><a class="nav-link" href="meusPets.html"><span></span>Meus Pets</a></li>
+<li class="nav-item"><a class="nav-link" href="agendamentos.html"><span></span>Agendamentos</a></li>
+<li class="nav-item"><a class="nav-link active" href="nutricao.html" aria-current="page"><span></span>Nutrição</a></li>
+<li class="nav-item"><a class="nav-link" href="financas.html"><span></span>Finanças</a></li>
+      </ul>
+    </div>
+  </div>
+</aside>
+<!-- FIM: Bootstrap Offcanvas + Nav -->
+
+<main class="content">
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+  <div><h1 class="h2 mb-1">Nutrição</h1><p class="text-secondary mb-0">Escolha o animal para ver alimentação, rotina e dicas.</p></div>
+  
+</div><!-- INÍCIO: Bootstrap Nav tabs (Painel do pet / Dicas) -->
+<ul class="nav nav-tabs mb-4" id="abasNutricao" role="tablist">
+  <li class="nav-item" role="presentation"><button class="nav-link active" id="aba-painel" data-bs-toggle="tab" data-bs-target="#painel" type="button" role="tab" aria-controls="painel" aria-selected="true">Painel do pet</button></li>
+  <li class="nav-item" role="presentation"><button class="nav-link" id="aba-dicas" data-bs-toggle="tab" data-bs-target="#aba-dicas-conteudo" type="button" role="tab" aria-controls="aba-dicas-conteudo" aria-selected="false">Dicas</button></li>
+</ul>
+
+<!-- FIM: Bootstrap Nav tabs (Painel do pet / Dicas) -->
+<div class="tab-content">
+
+<div class="tab-pane fade show active" id="painel" role="tabpanel" aria-labelledby="aba-painel" tabindex="0">
+<!-- INÍCIO: Bootstrap Nav pills (seletor de animal) -->
+<ul class="nav nav-pills pet-select flex-nowrap overflow-auto mb-4" role="tablist"><li class="nav-item" role="presentation"><button class="nav-link active" id="pill-0" data-bs-toggle="pill" data-bs-target="#pet-0" type="button" role="tab" aria-controls="pet-0" aria-selected="true"><img src="assets/img/golden.png" class="rounded-circle" alt="">Thor</button></li>
+<li class="nav-item" role="presentation"><button class="nav-link" id="pill-1" data-bs-toggle="pill" data-bs-target="#pet-1" type="button" role="tab" aria-controls="pet-1" aria-selected="false"><img src="assets/img/gato-laranja.png" class="rounded-circle" alt="">Mel</button></li>
+<li class="nav-item" role="presentation"><button class="nav-link" id="pill-2" data-bs-toggle="pill" data-bs-target="#pet-2" type="button" role="tab" aria-controls="pet-2" aria-selected="false"><img src="assets/img/collie.png" class="rounded-circle" alt="">Bob</button></li>
+<li class="nav-item" role="presentation"><button class="nav-link" id="pill-3" data-bs-toggle="pill" data-bs-target="#pet-3" type="button" role="tab" aria-controls="pet-3" aria-selected="false"><img src="assets/img/gato-rajado.png" class="rounded-circle" alt="">Luna</button></li>
+<li class="nav-item" role="presentation"><button class="nav-link" id="pill-4" data-bs-toggle="pill" data-bs-target="#pet-4" type="button" role="tab" aria-controls="pet-4" aria-selected="false"><img src="assets/img/filhote.png" class="rounded-circle" alt="">Pipoca</button></li>
+<li class="nav-item" role="presentation"><button class="nav-link" id="pill-5" data-bs-toggle="pill" data-bs-target="#pet-5" type="button" role="tab" aria-controls="pet-5" aria-selected="false"><img src="assets/img/gato-cinza.png" class="rounded-circle" alt="">Nina</button></li>
+</ul>
+<!-- FIM: Bootstrap Nav pills (seletor animal) -->
+
+<div class="tab-content">
+<!-- INÍCIO: Bootstrap Tab pane (painel de Thor) -->
+<div class="tab-pane fade show active" id="pet-0" role="tabpanel" aria-labelledby="pill-0" tabindex="0">
+  <div class="row g-3">
+    <div class="col-lg-4"><div class="card h-100 p-4 text-center">
+      <img src="assets/img/golden.png" class="pet-photo rounded-circle mx-auto mb-3" alt="Thor"><h2 class="h5">Thor</h2>
+      <p class="text-secondary mb-2">Ração Premium Adultos Raça Grande, 15 kg</p><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark mx-auto">Porção diária: 400 g</span></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><span class="stat-icon bg-success bg-opacity-25 mb-3">🥣</span>
+      <div class="stat-label">Gasto com alimentação em novembro</div><div class="stat-value">R$ 80,00</div>
+      <small class="text-secondary mt-auto">Valor vindo da página de Finanças.</small></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><h3 class="h6 mb-3">Rotina alimentar de hoje</h3>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r0-0" checked><label class="form-check-label fw-bold" for="r0-0">Café da manhã</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r0-1" checked><label class="form-check-label fw-bold" for="r0-1">Água fresca (manhã)</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r0-2"><label class="form-check-label fw-bold" for="r0-2">Jantar</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r0-3"><label class="form-check-label fw-bold" for="r0-3">Água fresca (noite)</label></div>
+</div></div>
+  </div>
+</div>
+<!-- FIM: Bootstrap Tab pane (painel de Thor) -->
+
+<!-- INÍCIO: Bootstrap Tab pane (painel de Mel) -->
+<div class="tab-pane fade" id="pet-1" role="tabpanel" aria-labelledby="pill-1" tabindex="0">
+  <div class="row g-3">
+    <div class="col-lg-4"><div class="card h-100 p-4 text-center">
+      <img src="assets/img/gato-laranja.png" class="pet-photo rounded-circle mx-auto mb-3" alt="Mel"><h2 class="h5">Mel</h2>
+      <p class="text-secondary mb-2">Ração Super Premium Gatos Castrados, 3 kg</p><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark mx-auto">Porção diária: 55 g</span></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><span class="stat-icon bg-success bg-opacity-25 mb-3">🥣</span>
+      <div class="stat-label">Gasto com alimentação em novembro</div><div class="stat-value">R$ 30,00</div>
+      <small class="text-secondary mt-auto">Valor vindo da página de Finanças.</small></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><h3 class="h6 mb-3">Rotina alimentar de hoje</h3>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r1-0" checked><label class="form-check-label fw-bold" for="r1-0">Café da manhã</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r1-1" checked><label class="form-check-label fw-bold" for="r1-1">Água fresca (manhã)</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r1-2"><label class="form-check-label fw-bold" for="r1-2">Jantar</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r1-3"><label class="form-check-label fw-bold" for="r1-3">Água fresca (noite)</label></div>
+</div></div>
+  </div>
+</div>
+<!-- FIM: Bootstrap Tab pane (painel de Mel) -->
+
+<!-- INÍCIO: Bootstrap Tab pane (painel de Bob) -->
+<div class="tab-pane fade" id="pet-2" role="tabpanel" aria-labelledby="pill-2" tabindex="0">
+  <div class="row g-3">
+    <div class="col-lg-4"><div class="card h-100 p-4 text-center">
+      <img src="assets/img/collie.png" class="pet-photo rounded-circle mx-auto mb-3" alt="Bob"><h2 class="h5">Bob</h2>
+      <p class="text-secondary mb-2">Ração Premium Adultos Raça Média, 10 kg</p><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark mx-auto">Porção diária: 280 g</span></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><span class="stat-icon bg-success bg-opacity-25 mb-3">🥣</span>
+      <div class="stat-label">Gasto com alimentação em novembro</div><div class="stat-value">R$ 55,00</div>
+      <small class="text-secondary mt-auto">Valor vindo da página de Finanças.</small></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><h3 class="h6 mb-3">Rotina alimentar de hoje</h3>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r2-0" checked><label class="form-check-label fw-bold" for="r2-0">Café da manhã</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r2-1" checked><label class="form-check-label fw-bold" for="r2-1">Água fresca (manhã)</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r2-2"><label class="form-check-label fw-bold" for="r2-2">Jantar</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r2-3"><label class="form-check-label fw-bold" for="r2-3">Água fresca (noite)</label></div>
+</div></div>
+  </div>
+</div>
+<!-- FIM: Bootstrap Tab pane (painel de Bob) -->
+
+<!-- INÍCIO: Bootstrap Tab pane (painel de Luna) -->
+<div class="tab-pane fade" id="pet-3" role="tabpanel" aria-labelledby="pill-3" tabindex="0">
+  <div class="row g-3">
+    <div class="col-lg-4"><div class="card h-100 p-4 text-center">
+      <img src="assets/img/gato-rajado.png" class="pet-photo rounded-circle mx-auto mb-3" alt="Luna"><h2 class="h5">Luna</h2>
+      <p class="text-secondary mb-2">Ração Premium Gatos Adultos, 3 kg</p><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark mx-auto">Porção diária: 60 g</span></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><span class="stat-icon bg-success bg-opacity-25 mb-3">🥣</span>
+      <div class="stat-label">Gasto com alimentação em novembro</div><div class="stat-value">R$ 25,00</div>
+      <small class="text-secondary mt-auto">Valor vindo da página de Finanças.</small></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><h3 class="h6 mb-3">Rotina alimentar de hoje</h3>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r3-0" checked><label class="form-check-label fw-bold" for="r3-0">Café da manhã</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r3-1" checked><label class="form-check-label fw-bold" for="r3-1">Água fresca (manhã)</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r3-2"><label class="form-check-label fw-bold" for="r3-2">Jantar</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r3-3"><label class="form-check-label fw-bold" for="r3-3">Água fresca (noite)</label></div>
+</div></div>
+  </div>
+</div>
+<!-- FIM: Bootstrap Tab pane (painel de Luna) -->
+
+<!-- INÍCIO: Bootstrap Tab pane (painel de Pipoca) -->
+<div class="tab-pane fade" id="pet-4" role="tabpanel" aria-labelledby="pill-4" tabindex="0">
+  <div class="row g-3">
+    <div class="col-lg-4"><div class="card h-100 p-4 text-center">
+      <img src="assets/img/filhote.png" class="pet-photo rounded-circle mx-auto mb-3" alt="Pipoca"><h2 class="h5">Pipoca</h2>
+      <p class="text-secondary mb-2">Ração Filhotes Raças Pequenas, 7 kg</p><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark mx-auto">Porção diária: 150 g</span></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><span class="stat-icon bg-success bg-opacity-25 mb-3">🥣</span>
+      <div class="stat-label">Gasto com alimentação em novembro</div><div class="stat-value">R$ 35,00</div>
+      <small class="text-secondary mt-auto">Valor vindo da página de Finanças.</small></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><h3 class="h6 mb-3">Rotina alimentar de hoje</h3>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r4-0" checked><label class="form-check-label fw-bold" for="r4-0">Café da manhã</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r4-1" checked><label class="form-check-label fw-bold" for="r4-1">Água fresca (manhã)</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r4-2"><label class="form-check-label fw-bold" for="r4-2">Jantar</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r4-3"><label class="form-check-label fw-bold" for="r4-3">Água fresca (noite)</label></div>
+</div></div>
+  </div>
+</div>
+<!-- FIM: Bootstrap Tab pane (painel de Pipoca) -->
+
+<!-- INÍCIO: Bootstrap Tab pane (painel de Nina) -->
+<div class="tab-pane fade" id="pet-5" role="tabpanel" aria-labelledby="pill-5" tabindex="0">
+  <div class="row g-3">
+    <div class="col-lg-4"><div class="card h-100 p-4 text-center">
+      <img src="assets/img/gato-cinza.png" class="pet-photo rounded-circle mx-auto mb-3" alt="Nina"><h2 class="h5">Nina</h2>
+      <p class="text-secondary mb-2">Ração Super Premium Gatos Castrados, 3 kg</p><span class="badge rounded-pill bg-orange bg-opacity-25 text-dark mx-auto">Porção diária: 50 g</span></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><span class="stat-icon bg-success bg-opacity-25 mb-3">🥣</span>
+      <div class="stat-label">Gasto com alimentação em novembro</div><div class="stat-value">R$ 20,00</div>
+      <small class="text-secondary mt-auto">Valor vindo da página de Finanças.</small></div></div>
+    <div class="col-lg-4"><div class="card h-100 p-4"><h3 class="h6 mb-3">Rotina alimentar de hoje</h3>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r5-0" checked><label class="form-check-label fw-bold" for="r5-0">Café da manhã</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r5-1" checked><label class="form-check-label fw-bold" for="r5-1">Água fresca (manhã)</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r5-2"><label class="form-check-label fw-bold" for="r5-2">Jantar</label></div>
+<div class="form-check check-card mb-2"><input class="form-check-input" type="checkbox" id="r5-3"><label class="form-check-label fw-bold" for="r5-3">Água fresca (noite)</label></div>
+</div></div>
+  </div>
+</div>
+<!-- FIM: Bootstrap Tab pane (painel de Nina) -->
+</div>
+
+</div>
+<div class="tab-pane fade" id="aba-dicas-conteudo" role="tabpanel" aria-labelledby="aba-dicas" tabindex="0">
+
+<!-- INÍCIO: Bootstrap Accordion (dicas de nutrição) -->
+<div class="accordion" id="dicas">
+  <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#d1" aria-expanded="true" aria-controls="d1">⚠️ Alimentos perigosos</button></h2>
+    <div id="d1" class="accordion-collapse collapse show" data-bs-parent="#dicas"><div class="accordion-body p-0"><ul class="list-group list-group-flush">
+<li class="list-group-item d-flex gap-3 align-items-center"><span class="fs-4">🍫</span><div><strong>Chocolate</strong><div class="small text-secondary">Contém teobromina, tóxica para cães e gatos.</div></div></li>
+<li class="list-group-item d-flex gap-3 align-items-center"><span class="fs-4">🍇</span><div><strong>Uva e passas</strong><div class="small text-secondary">Podem causar insuficiência renal.</div></div></li>
+<li class="list-group-item d-flex gap-3 align-items-center"><span class="fs-4">🧄</span><div><strong>Alho e cebola</strong><div class="small text-secondary">Danificam as células do sangue.</div></div></li>
+<li class="list-group-item d-flex gap-3 align-items-center"><span class="fs-4">🥑</span><div><strong>Abacate</strong><div class="small text-secondary">A persina causa vômito e diarreia.</div></div></li>
+<li class="list-group-item d-flex gap-3 align-items-center"><span class="fs-4">🍬</span><div><strong>Xilitol (balas e chicletes)</strong><div class="small text-secondary">Provoca queda brusca de açúcar no sangue.</div></div></li>
+<li class="list-group-item d-flex gap-3 align-items-center"><span class="fs-4">☕</span><div><strong>Café e chá</strong><div class="small text-secondary">A cafeína afeta coração e sistema nervoso.</div></div></li>
+</ul></div></div></div>
+  <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#d2" aria-expanded="false" aria-controls="d2">🔄 Troca de ração</button></h2>
+    <div id="d2" class="accordion-collapse collapse" data-bs-parent="#dicas"><div class="accordion-body">
+      <p>Troque a ração aos poucos, em 7 dias, para evitar desconforto na digestão.</p>
+      <div class="table-responsive"><table class="table table-sm"><thead><tr><th>Dias</th><th>Ração antiga</th><th>Ração nova</th></tr></thead><tbody>
+      <tr><td>1 e 2</td><td>75%</td><td>25%</td></tr><tr><td>3 e 4</td><td>50%</td><td>50%</td></tr>
+      <tr><td>5 e 6</td><td>25%</td><td>75%</td></tr><tr><td>7</td><td>0%</td><td>100%</td></tr></tbody></table></div></div></div></div>
+  <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#d3" aria-expanded="false" aria-controls="d3">⚖️ Quantidade adequada de ração</button></h2>
+    <div id="d3" class="accordion-collapse collapse" data-bs-parent="#dicas"><div class="accordion-body">
+      <p>Valores de referência para cães adultos. Confirme sempre na embalagem e com o veterinário.</p>
+      <div class="table-responsive"><table class="table table-sm"><thead><tr><th>Peso do cão</th><th>Porção diária</th></tr></thead><tbody>
+      <tr><td>Até 5 kg</td><td>60 a 100 g</td></tr><tr><td>5 a 10 kg</td><td>100 a 180 g</td></tr>
+      <tr><td>10 a 25 kg</td><td>180 a 350 g</td></tr><tr><td>25 a 40 kg</td><td>350 a 500 g</td></tr></tbody></table></div></div></div></div>
+</div>
+<!-- FIM: Bootstrap Accordion (dicas de nutrição) -->
+</div>
+
+</div>
+</main>
+<!-- INÍCIO: Bootstrap JS (menu sanduíche, modais, abas e acordeões) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- FIM: Bootstrap JS -->
 </body>
 </html>
