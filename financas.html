@@ -19,7 +19,7 @@
 </head>
 
 <body>
-<!-- INÍCIO: Bootstrap Navbar (barra superior mobile com botão sanduíche) -->
+<!-- INÍCIO: Bootstrap Navbar (menu sanduíche) -->
 <header class="topbar navbar d-lg-none px-3 sticky-top">
   <a class="navbar-brand d-flex align-items-center gap-2 text-white fw-bold" href="index.html">
     <img src="assets/img/logo.png" alt="" width="40" height="40" class="bg-white rounded-3 p-1"> Diário do Pet
@@ -27,9 +27,9 @@
   <button class="btn btn-orange" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral"
           aria-controls="menuLateral" aria-label="Abrir menu">☰</button>
 </header>
-<!-- FIM: Bootstrap Navbar (barra superior mobile com botão sanduíche) -->
+<!-- FIM: Bootstrap Navbar (menu sanduíche) -->
 
-<!-- INÍCIO: Bootstrap Offcanvas + Nav (menu lateral azul marinho) -->
+<!-- INÍCIO: Bootstrap Offcanvas + Nav (menu lateral) -->
 <aside class="sidebar">
   <div class="offcanvas-lg offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="menuTitulo">
     <div class="offcanvas-header d-lg-none">
@@ -45,18 +45,19 @@
 <li class="nav-item"><a class="nav-link" href="nutricao.html"><span></span>Nutrição</a></li>
 <li class="nav-item"><a class="nav-link active" href="financas.html" aria-current="page"><span></span>Finanças</a></li>
 <li class="nav-item"><a class="nav-link" href="petShop.html"><span></span>PetShop</a></li>
-
       </ul>
     </div>
   </div>
 </aside>
-<!-- FIM: Bootstrap Offcanvas + Nav (menu lateral azul marinho) -->
+<!-- FIM: Bootstrap Offcanvas + Nav (menu lateral) -->
 
 <main class="content">
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
   <div><h1 class="h2 mb-1">Finanças</h1><p class="text-secondary mb-0">Gastos de 2026 com saúde, alimentação e cuidados.</p></div>
   <button class="btn btn-orange px-4 py-2" type="button" data-bs-toggle="modal" data-bs-target="#modalGasto">＋ Nova despesa</button>
-</div><!-- INÍCIO: Bootstrap Grid + Cards (totais por categoria) -->
+</div>
+
+<!-- INÍCIO: Bootstrap Grid + Cards (totais por categoria) -->
 <div class="row g-3 mb-4">
 <div class="col-md-4"><div class="card p-3 h-100 flex-row align-items-center gap-3"><span class="stat-icon bg-orange bg-opacity-25">🩺</span>
 <div><div class="stat-label">Veterinário</div><div class="stat-value">R$ 2.620,00</div></div></div></div>
@@ -67,7 +68,7 @@
 </div>
 <!-- FIM: Bootstrap Grid + Cards (totais por categoria) -->
 
-<!-- INÍCIO: Bootstrap Card (gráfico mensal feito só com CSS) -->
+<!-- INÍCIO: Bootstrap Card (gráfico mensal feito com CSS) -->
 <section class="card p-4 mb-4"><h2 class="h5 mb-0">Gastos por mês (R$)</h2>
 <p class="text-secondary small">A barra azul marinho mostra o mês com mais despesas do ano.</p>
 <div class="chart-scroll"><div class="chart">
@@ -84,7 +85,7 @@
 <div class="chart-col"><span class="chart-val">690</span><div class="chart-bar top" style="--v:99" role="img" aria-label="Nov: R$ 690"></div><span class="chart-month">Nov</span></div>
 <div class="chart-col"><span class="chart-val">210</span><div class="chart-bar" style="--v:30" role="img" aria-label="Dez: R$ 210"></div><span class="chart-month">Dez</span></div>
 </div></div></section>
-<!-- FIM: Bootstrap Card (gráfico mensal feito só com CSS) -->
+<!-- FIM: Bootstrap Card (gráfico mensal feito com CSS) -->
 
 <!-- INÍCIO: Bootstrap Card + Table responsiva (histórico) -->
 <section class="card p-3"><h2 class="h5 px-2 pt-2">Histórico</h2><div class="table-responsive">
