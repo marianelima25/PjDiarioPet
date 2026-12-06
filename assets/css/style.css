@@ -12,12 +12,15 @@
 body {
   background: var(--ice);
   color: var(--ink);
-  font-family: "Manrope", sans-serif;
+  font-family: "Nunito", sans-serif;
 }
 
-h1, h2, h3, h4, h5 { color: var(--navy); font-weight: 800; letter-spacing: -.01em; }
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+}
 
-/* ---------- Menu lateral (desktop) / sanduíche (mobile) ---------- */
+/* - Menu lateral (desktop) / sanduíche (mobile) */
 .sidebar {
   background: var(--navy);
   display: flex;
@@ -140,3 +143,16 @@ h1, h2, h3, h4, h5 { color: var(--navy); font-weight: 800; letter-spacing: -.01e
 
 /* Acessibilidade ---------- */
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+/* PetShop (produtos) ---------- */
+.product-card { overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
+.product-card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(11, 37, 69, .12); }
+.product-img {
+  position: relative; aspect-ratio: 1 / 1; background: #fff3e6;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* Emoji de reserva: aparece atrás da foto enquanto a imagem não é adicionada */
+.product-img::before { content: attr(data-emoji); position: absolute; font-size: 3.5rem; }
+.product-img img { position: relative; width: 100%; height: 100%; object-fit: cover; font-size: 0; }
+.product-price { white-space: nowrap; font-size: 1.2rem; font-weight: 800; color: var(--navy); }
