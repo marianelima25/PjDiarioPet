@@ -85,22 +85,19 @@ h1, h2, h3 {
 .bg-navy { background: var(--navy) !important; }
 
 /* Banner da Home ---------- */
-.hero {
-  background: linear-gradient(135deg, var(--navy) 55%, var(--navy-soft));
+.hero-home {
+  background-image: url("../img/banner-home.png") !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
   color: #fff;
   border-radius: 28px;
   overflow: hidden;
   position: relative;
+  min-height: 245px;
 }
 .hero h1 { color: #fff; }
-.hero::after {
-  content: ""; position: absolute; right: -60px; bottom: -80px;
-  width: 260px; height: 260px; border-radius: 50%; background: var(--orange); opacity: .9;
-}
-.hero-pets { position: relative; z-index: 1; display: flex; justify-content: center; align-items: flex-end; }
-.hero-pets img { width: 44%; max-width: 190px; }
-.hero-pets img + img { margin-left: -8%; margin-bottom: -4%; }
-.hero-badge { background: rgba(255, 255, 255, .12); border-radius: 50px; padding: .3rem .9rem; font-size: .85rem; }
 
 /* Avatares e cards de pets ---------- */
 .avatar-lg { width: 76px; height: 76px; object-fit: cover; }
@@ -114,6 +111,13 @@ h1, h2, h3 {
 }
 .stat-value { font-size: 1.6rem; font-weight: 800; color: var(--navy); }
 .stat-label { color: var(--muted); font-size: .9rem; }
+
+.product-price {
+    font-family: 'Fredoka', sans-serif !important;
+    font-size: 23px !important;
+    font-weight: 600 !important;
+    color: #0D2949 !important;
+}
 
 /* Tabelas ---------- */
 .table { --bs-table-bg: transparent; margin: 0; }
@@ -141,10 +145,23 @@ h1, h2, h3 {
 .accordion-button:not(.collapsed) { background: #fff3e6; color: var(--navy); }
 .accordion-item { border: 0; border-radius: 16px !important; overflow: hidden; margin-bottom: .75rem; box-shadow: 0 6px 20px rgba(11, 37, 69, .06); }
 
-/* Acessibilidade ---------- */
-:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
-
 /* PetShop (produtos) ---------- */
+/* PetShop - Banner */
+.hero-petshop {
+    background-image: url("../img/banner-petshop.png") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #0b2545;
+
+    color: #fff;
+    border-radius: 28px;
+    overflow: hidden;
+    position: relative;
+
+    min-height: 350px;
+}
+
 .product-card { overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
 .product-card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(11, 37, 69, .12); }
 .product-img {
@@ -152,7 +169,5 @@ h1, h2, h3 {
   display: flex; align-items: center; justify-content: center;
 }
 
-/* Emoji de reserva: aparece atrás da foto enquanto a imagem não é adicionada */
-.product-img::before { content: attr(data-emoji); position: absolute; font-size: 3.5rem; }
-.product-img img { position: relative; width: 100%; height: 100%; object-fit: cover; font-size: 0; }
-.product-price { white-space: nowrap; font-size: 1.2rem; font-weight: 800; color: var(--navy); }
+/* Acessibilidade ---------- */
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }

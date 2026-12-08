@@ -53,22 +53,29 @@
 
 <main class="content">
 
-<!-- INÍCIO: Bootstrap Container/Grid do banner inicial -->
-<section class="hero p-4 p-md-5 mb-4">
+<!-- INÍCIO: Banner inicial da Home -->
+<section class="hero hero-home p-4 p-md-5 mb-4">
   <div class="row align-items-center g-4">
     <div class="col-md-7 position-relative" style="z-index:1">
       <span class="hero-badge">Diário do Pet</span>
-      <h1 class="display-6 mt-3 mb-3">Toda a rotina do seu pet em um só lugar</h1>
-      <p class="mb-4 text-white-50">Cadastre seus bichinhos, organize consultas e banhos, acompanhe a alimentação e controle os gastos sem planilhas.</p>
-      <a href="meusPets.html" class="btn btn-orange px-4 py-2">Ver meus pets</a>
-      <a href="agendamentos.html" class="btn btn-outline-light rounded-3 px-4 py-2 ms-1">Agendamentos</a>
+      <h1 class="display-6 mt-3 mb-3">
+        Toda a rotina do seu pet em um só lugar
+      </h1>
+      <p class="mb-4 text-white-50">
+        Cadastre seus bichinhos, organize consultas e banhos,
+        acompanhe a alimentação e controle os gastos sem planilhas.
+      </p>
+      <a href="meusPets.html" class="btn btn-orange px-4 py-2">
+        Ver meus pets
+      </a>
+      <a href="agendamentos.html" class="btn btn-outline-light rounded-3 px-4 py-2 ms-1">
+        Agendamentos
+      </a>
     </div>
-    <div class="col-md-5"><div class="hero-pets">
-      <img src="assets/img/golden.png" alt="Cachorro golden retriever sorrindo"><img src="assets/img/gato-rajado.png" alt="Gato tigrado">
-    </div></div>
   </div>
 </section>
-<!-- FIM: Bootstrap Container/Grid do banner inicial -->
+<!-- FIM: Banner inicial da Home -->
+
 
 <!-- INÍCIO: Bootstrap Card (animais cadastrados) -->
 <section class="card p-4 mb-4"><h2 class="h5 mb-3">Animais cadastrados</h2><div class="row g-3">
@@ -97,16 +104,16 @@
 
 <!-- INÍCIO: Bootstrap Grid + Cards (indicadores do dashboard) -->
 <div class="row g-3 mb-4"><div class="col-6 col-xl-3"><div class="card h-100 p-3">
-  <span class="stat-icon bg-orange bg-opacity-25 mb-3">🩺</span><div class="stat-value">R$ 320</div><div class="stat-label">Gasto com veterinário</div>
+  <img src="assets/img/vetsimb.png" alt="Veterinário" width="60" height="60"><div class="stat-value">R$ 320</div><div class="stat-label">Gasto com veterinário</div>
 </div></div>
 <div class="col-6 col-xl-3"><div class="card h-100 p-3">
-  <span class="stat-icon bg-success bg-opacity-25 mb-3">🥣</span><div class="stat-value">R$ 245</div><div class="stat-label">Gasto com alimentação</div>
+  <img src="assets/img/racaosimb.png" alt="Ração" width="60" height="60"><div class="stat-value">R$ 245</div><div class="stat-label">Gasto com alimentação</div>
 </div></div>
 <div class="col-6 col-xl-3"><div class="card h-100 p-3">
-  <span class="stat-icon bg-primary bg-opacity-25 mb-3">🛍️</span><div class="stat-value">R$ 125</div><div class="stat-label">Gasto com petshop</div>
+  <img src="assets/img/petshopsimb.png" alt="Petshop" width="60" height="60"><div class="stat-value">R$ 125</div><div class="stat-label">Gasto com petshop</div>
 </div></div>
 <div class="col-6 col-xl-3"><div class="card h-100 p-3">
-  <span class="stat-icon bg-navy text-white mb-3">📊</span><div class="stat-value">R$ 690</div><div class="stat-label">Total do último mês (+60% vs. outubro)</div>
+  <img src="assets/img/financassimb.png" alt="Finanças" width="60" height="60"><div class="stat-value">R$ 690</div><div class="stat-label">Total do último mês (+60% vs. outubro)</div>
 </div></div>
 </div>
 <!-- FIM: Bootstrap Grid + Cards (indicadores do dashboard) -->
@@ -147,5 +154,6 @@
 <!-- INÍCIO: Bootstrap JS (menu sanduíche, modais, abas e acordeões) -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- FIM: Bootstrap JS -->
+ 
 </body>
 </html>
