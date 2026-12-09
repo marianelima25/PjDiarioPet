@@ -68,9 +68,9 @@ As funcionalidades inicialmente previstas poderão ser aprimoradas conforme as n
 
 Projeto desenvolvido por:
 
-- [Mariane de Moraes Lima]
-- [Hiarly de Souza Cunha]
-- [Yuri Campos de Farias]
+- Mariane de Moraes Lima
+- Hiarly de Souza Cunha
+- Yuri Campos de Farias
 
 ## 📄 Licença
 
