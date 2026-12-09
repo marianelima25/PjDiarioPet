@@ -35,11 +35,12 @@ h1, h2, h3 {
 
 .brand-box {
   background: #fff;
-  border-radius: 22px;
-  padding: .6rem;
+  border-radius: 20px;
+  padding: 0rem;
   margin-bottom: 1.5rem;
   display: block;
   width: 100%;
+  overflow: hidden;
 }
 
 .brand-box img {
