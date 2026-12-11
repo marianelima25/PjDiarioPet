@@ -18,7 +18,7 @@
   <link href="assets/css/style.css" rel="stylesheet">
 </head>
 <body>
-<!-- INÍCIO: Bootstrap Navbar (barra superior mobile com botão sanduíche) -->
+<!-- INÍCIO: Bootstrap Navbar (Menu sanduíche) -->
 <header class="topbar navbar d-lg-none px-3 sticky-top">
   <a class="navbar-brand d-flex align-items-center gap-2 text-white fw-bold" href="index.html">
     <img src="assets/img/logo.png" alt="" width="40" height="40" class="bg-white rounded-3 p-1"> Diário do Pet
@@ -26,8 +26,9 @@
   <button class="btn btn-orange" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral"
           aria-controls="menuLateral" aria-label="Abrir menu">☰</button>
 </header>
-<!-- FIM: Bootstrap Navbar (barra superior mobile com botão sanduíche) -->
-<!-- INÍCIO: Bootstrap Offcanvas + Nav (menu lateral azul marinho) -->
+<!-- FIM: Bootstrap Navbar (Menu sanduíche) -->
+
+<!-- INÍCIO: Bootstrap Offcanvas + Nav (menu lateral) -->
 <aside class="sidebar">
   <div class="offcanvas-lg offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="menuTitulo">
     <div class="offcanvas-header d-lg-none">
@@ -43,24 +44,24 @@
 <li class="nav-item"><a class="nav-link" href="nutricao.html"><span></span>Nutrição</a></li>
 <li class="nav-item"><a class="nav-link" href="financas.html"><span></span>Finanças</a></li>
 <li class="nav-item"><a class="nav-link" href="petShop.html"><span></span>PetShop</a></li>
-
       </ul>
     </div>
   </div>
 </aside>
-<!-- FIM: Bootstrap Offcanvas + Nav (menu lateral azul marinho) -->
+<!-- FIM: Bootstrap Offcanvas + Nav (menu lateral) -->
 
 <main class="content">
 <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
   <div><h1 class="h2 mb-1">Agendamentos</h1><p class="text-secondary mb-0">Consultas, vacinas, banhos e demais serviços.</p></div>
   <button class="btn btn-orange px-4 py-2" type="button" data-bs-toggle="modal" data-bs-target="#modalAgenda">＋ Novo agendamento</button>
+
 </div><!-- INÍCIO: Bootstrap Card + Table responsiva -->
 <div class="card p-3"><div class="table-responsive">
 <table class="table table-hover align-middle">
 <thead><tr><th>Animal</th><th>Atividade</th><th>Data</th><th>Hora</th><th>Status</th><th class="text-end">Excluir</th></tr></thead>
 <tbody>
 <tr><td><div class="d-flex align-items-center gap-2"><img src="assets/img/golden.png" class="rounded-circle" width="38" height="38" alt=""><strong>Fred</strong></div></td>
-<td>Vacina V10</td><td>08/12/2026</td><td>09:30</td><td><span class="badge rounded-pill bg-green text-white">Confirmado</span></td><td class="text-end"><button class="btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir agendamento de Fred">🗑️</button></td></tr>
+<td>Vacina</td><td>08/01/2027</td><td>09:30</td><td><span class="badge rounded-pill bg-green text-white">Confirmado</span></td><td class="text-end"><button class="btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir agendamento de Fred">🗑️</button></td></tr>
 <tr><td><div class="d-flex align-items-center gap-2"><img src="assets/img/gato-laranja.png" class="rounded-circle" width="38" height="38" alt=""><strong>Mel</strong></div></td>
 <td>Banho e tosa</td><td>10/12/2026</td><td>14:00</td><td><span class="badge rounded-pill bg-navy text-white">Agendamento</span></td><td class="text-end"><button class="btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir agendamento de Mel">🗑️</button></td></tr>
 <tr><td><div class="d-flex align-items-center gap-2"><img src="assets/img/collie.png" class="rounded-circle" width="38" height="38" alt=""><strong>Bob</strong></div></td>
@@ -68,11 +69,12 @@
 <tr><td><div class="d-flex align-items-center gap-2"><img src="assets/img/gato-rajado.png" class="rounded-circle" width="38" height="38" alt=""><strong>Luna</strong></div></td>
 <td>Vermífugo</td><td>15/12/2026</td><td>16:00</td><td><span class="badge rounded-pill bg-navy text-white">Agendamento</span></td><td class="text-end"><button class="btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir agendamento de Luna">🗑️</button></td></tr>
 <tr><td><div class="d-flex align-items-center gap-2"><img src="assets/img/filhote.png" class="rounded-circle" width="38" height="38" alt=""><strong>Pipoca</strong></div></td>
-<td>Vacina V8</td><td>28/11/2026</td><td>11:00</td><td><span class="badge rounded-pill bg-secondary text-white">Concluído</span></td><td class="text-end"><button class="btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir agendamento de Pipoca">🗑️</button></td></tr>
+<td>Vacina</td><td>02/02/2027</td><td>11:00</td><td><span class="badge rounded-pill bg-secondary text-white">Concluído</span></td><td class="text-end"><button class="btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir agendamento de Pipoca">🗑️</button></td></tr>
 <tr><td><div class="d-flex align-items-center gap-2"><img src="assets/img/gato-cinza.png" class="rounded-circle" width="38" height="38" alt=""><strong>Nina</strong></div></td>
-<td>Castração (retorno)</td><td>25/11/2026</td><td>08:45</td><td><span class="badge rounded-pill bg-secondary text-white">Concluído</span></td><td class="text-end"><button class="btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir agendamento de Nina">🗑️</button></td></tr>
+<td>Castração (retorno)</td><td>10/01/2027</td><td>08:45</td><td><span class="badge rounded-pill bg-secondary text-white">Concluído</span></td><td class="text-end"><button class="btn btn-sm btn-outline-danger rounded-3" type="button" aria-label="Excluir agendamento de Nina">🗑️</button></td></tr>
 </tbody></table></div></div>
 <!-- FIM: Bootstrap Card + Table responsiva -->
+
 <!-- INÍCIO: Bootstrap Modal (Novo agendamento) -->
 <div class="modal fade" id="modalAgenda" tabindex="-1" aria-labelledby="modalAgendaLabel" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered">
@@ -96,7 +98,7 @@
 <!-- FIM: Bootstrap Modal (Novo agendamento) -->
 
 </main>
-<!-- INÍCIO: Bootstrap JS (menu sanduíche, modais, abas e acordeões) -->
+<!-- INÍCIO: Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- FIM: Bootstrap JS -->
 </body>

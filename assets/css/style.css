@@ -126,7 +126,7 @@ h1, h2, h3 {
 .table thead th { color: var(--muted); font-weight: 700; font-size: .85rem; border-bottom-width: 2px; white-space: nowrap; }
 .table td { vertical-align: middle; }
 
-/* Gráfico mensal (apenas CSS) ---------- */
+/* Gráfico mensal ---------- */
 .chart-scroll { overflow-x: auto; }
 .chart { display: flex; align-items: flex-end; gap: .5rem; height: 240px; min-width: 460px; padding-top: 1rem; }
 .chart-col { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
@@ -147,7 +147,6 @@ h1, h2, h3 {
 .accordion-button:not(.collapsed) { background: #fff3e6; color: var(--navy); }
 .accordion-item { border: 0; border-radius: 16px !important; overflow: hidden; margin-bottom: .75rem; box-shadow: 0 6px 20px rgba(11, 37, 69, .06); }
 
-/* PetShop (produtos) ---------- */
 /* PetShop - Banner */
 .hero-petshop {
     background-image: url("../img/banner-petshop.png") !important;
@@ -163,7 +162,7 @@ h1, h2, h3 {
 
     min-height: 350px;
 }
-
+/* PetShop (produtos) ---------- */
 .product-card { overflow: hidden; transition: transform .15s ease, box-shadow .15s ease; }
 .product-card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(11, 37, 69, .12); }
 .product-img {
